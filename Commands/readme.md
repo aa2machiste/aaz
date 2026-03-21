@@ -23,6 +23,9 @@
 - [apic](/Commands/apic/readme.md)
 : Manage Azure API Center services
 
+- [appnet](/Commands/appnet/readme.md)
+: Azure Kubernetes Application Network
+
 - [arc](/Commands/arc/readme.md)
 : Manage Azure Arc Machines.
 
@@ -31,6 +34,9 @@
 
 - [arcgateway](/Commands/arcgateway/readme.md)
 : Manage gateway connection on Arc machine
+
+- [artifact-signing](/Commands/artifact-signing/readme.md)
+: Manage artifact signing account.
 
 - [astronomer](/Commands/astronomer/readme.md)
 : Manage Azure Astronomer resources.
@@ -86,6 +92,9 @@
 - [compute-recommender](/Commands/compute-recommender/readme.md)
 : Manage sku/zone/region recommender info for compute resources
 
+- [computelimit](/Commands/computelimit/readme.md)
+: Manage compute shared limit resources
+
 - [computeschedule](/Commands/computeschedule/readme.md)
 : Computeschedule batch virtual machine operations
 
@@ -121,6 +130,9 @@
 
 - [dataprotection](/Commands/dataprotection/readme.md)
 : Manage dataprotection.
+
+- [dell](/Commands/dell/readme.md)
+: Manage Dell
 
 - [desktopvirtualization](/Commands/desktopvirtualization/readme.md)
 : Manage desktop virtualization.
@@ -205,6 +217,9 @@
 
 - [maintenance](/Commands/maintenance/readme.md)
 : Manage Maintenance
+
+- [managedcleanroom](/Commands/managedcleanroom/readme.md)
+: Manage Clean Room
 
 - [managedservices](/Commands/managedservices/readme.md)
 : Manage the registration assignments and definitions in Azure.
@@ -302,6 +317,9 @@
 - [restore-point](/Commands/restore-point/readme.md)
 : Manage restore point with res.
 
+- [role](/Commands/role/readme.md)
+: Manage Azure role-based access control (Azure RBAC)
+
 - [security](/Commands/security/readme.md)
 : Manage your security posture with Microsoft Defender for Cloud.
 
@@ -331,6 +349,9 @@
 
 - [sql](/Commands/sql/readme.md)
 : Manage Azure SQL Databases and Data Warehouses.
+
+- [sshkey](/Commands/sshkey/readme.md)
+: Manage Ssh Public Key
 
 - [stack-hci](/Commands/stack-hci/readme.md)
 : Manage Azure Stack HCI.
